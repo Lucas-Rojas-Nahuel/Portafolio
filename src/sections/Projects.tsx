@@ -1,29 +1,29 @@
 import { Code2, ExternalLink, ArrowUpRight } from "lucide-react";
+import fitforgePreview from "../../public/fitforge.avif";
+import solarDelRio from "../../public/solardelrio.avif";
 
 const PROJECTS = [
   {
     id: 1,
-    title: "Nexus Dashboard",
-    tags: ["React", "TypeScript", "Express", "PostgreSQL"],
+    title: "FITFORGE — Landing Page",
+    tags: ["React", "TypeScript", "Tailwind CSS", "Vite"],
     description:
-      "A real-time analytics dashboard for SaaS metrics with customizable widgets and role-based access controls. Built for teams that need full visibility without the noise.",
-    image:
-      "https://images.unsplash.com/photo-1551288049-bebda4e38f71?&w=600&h=300&fit=crop&fm=webp&q=80&auto=format",
-    code: "#",
-    live: "#",
+      "Landing page comercial desarrollada para un gimnasio local en Esquina, Corrientes. Incluye estética industrial oscura, videos verticales integrados (tour y vlog), horarios completos, grilla de planes con enlaces directos a WhatsApp, reglamento y SEO técnico.",
+    image: fitforgePreview,
+    code: "https://github.com/Lucas-Rojas-Nahuel/fitforge-web ",
+    live: "https://fitforgeprueba.netlify.app",
   },
   {
     id: 2,
-    title: "Folio Commerce",
-    tags: ["Next.js", "Tailwind CSS", "Stripe", "Prisma"],
+    title: "Solar del Río — Posada & Hostería",
+    tags: ["React", "TypeScript", "Tailwind CSS", "Vite"],
     description:
-      "A headless e-commerce platform crafted for independent creators — fast checkout, inventory management, and Stripe-powered payouts unified in one clean package.",
-    image:
-      "https://images.unsplash.com/photo-1460925895917-afdab827c52f?&w=600&h=300&fit=crop&fm=webp&q=80&auto=format",
-    code: "#",
-    live: "#",
+      "Landing page turística de conversión para una posada familiar en Esquina, Corrientes. Incluye buscador rápido de fechas con envío dinámico a WhatsApp, galería de habitaciones e integración directa con Google Maps y reseñas.",
+    image: solarDelRio,
+    code: "https://github.com/Lucas-Rojas-Nahuel/Solar-del-rio",
+    live: "https://solardelrio.netlify.app",
   },
-  {
+  /* {
     id: 3,
     title: "Relay API",
     tags: ["Node.js", "Express", "Redis", "Docker"],
@@ -33,7 +33,7 @@ const PROJECTS = [
       "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?&w=600&h=300&fit=crop&fm=webp&q=80&auto=format",
     code: "#",
     live: "#",
-  },
+  }, */
 ];
 
 function Projects({ dark }: { dark: boolean }) {
@@ -130,6 +130,7 @@ function Projects({ dark }: { dark: boolean }) {
                     href={href}
                     className="inline-flex items-center gap-1.5 text-xs text-muted-foreground hover:text-foreground transition-colors duration-200 group/link"
                     style={mono}
+                    target="_blank"
                   >
                     {icon}
                     {label}
