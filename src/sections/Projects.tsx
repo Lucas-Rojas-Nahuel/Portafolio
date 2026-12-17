@@ -5,20 +5,20 @@ import solarDelRio from "../../public/solardelrio.avif";
 const PROJECTS = [
   {
     id: 1,
-    title: "FITFORGE — Landing Page",
+    title: "FITFORGE — Sitio Comercial (Demo)",
     tags: ["React", "TypeScript", "Tailwind CSS", "Vite"],
     description:
-      "Landing page comercial desarrollada para un gimnasio local en Esquina, Corrientes. Incluye estética industrial oscura, videos verticales integrados (tour y vlog), horarios completos, grilla de planes con enlaces directos a WhatsApp, reglamento y SEO técnico.",
+      "Prototipo web comercial para un gimnasio local en Esquina, Corrientes. Estética industrial oscura con videos verticales integrados, horarios, grilla de planes con consulta directa a WhatsApp, reglamento y estructura preparada para SEO.",
     image: fitforgePreview,
-    code: "https://github.com/Lucas-Rojas-Nahuel/fitforge-web ",
+    code: "https://github.com/Lucas-Rojas-Nahuel/fitforge-web",
     live: "https://fitforgeprueba.netlify.app",
   },
   {
     id: 2,
-    title: "Solar del Río — Posada & Hostería",
+    title: "Solar del Río — Posada & Hostería (Demo)",
     tags: ["React", "TypeScript", "Tailwind CSS", "Vite"],
     description:
-      "Landing page turística de conversión para una posada familiar en Esquina, Corrientes. Incluye buscador rápido de fechas con envío dinámico a WhatsApp, galería de habitaciones e integración directa con Google Maps y reseñas.",
+      "Prototipo turístico enfocado en reservas directas para una posada familiar en Esquina, Corrientes. Incluye selector rápido de fechas que genera mensajes dinámicos para WhatsApp, galería de habitaciones e integración con Google Maps y reseñas.",
     image: solarDelRio,
     code: "https://github.com/Lucas-Rojas-Nahuel/Solar-del-rio",
     live: "https://solardelrio.netlify.app",
